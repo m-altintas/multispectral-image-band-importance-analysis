@@ -1,0 +1,45 @@
+# Core ML and Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Data Processing and Scientific Computing
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+scikit-learn>=1.3.0
+
+# Image Processing and Geospatial
+opencv-python>=4.8.0
+rasterio>=1.3.0
+tifffile>=2023.0.0
+Pillow>=10.0.0
+
+# Data Augmentation
+albumentations>=1.3.0
+albucore>=0.0.24
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.15.0
+
+# Progress Tracking
+tqdm>=4.65.0
+
+# Jupyter and Interactive Computing
+#jupyter>=1.0.0
+#ipykernel>=6.25.0
+#ipywidgets>=8.0.0
+
+# Utilities
+pathlib2>=2.3.7
+pyyaml>=6.0
+tensorboard>=2.13.0
+
+# Optional: For advanced models
+transformers>=4.30.0
+timm>=0.9.0
+
+# Optional: For Colab compatibility
+#google-colab>=0.0.1a2 
