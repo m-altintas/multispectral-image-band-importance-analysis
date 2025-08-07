@@ -1,0 +1,121 @@
+# Large data files and directories
+data/eurosat_npz.zip
+data/oscd_npz.zip
+data/eurosat/
+data/oscd/
+data/eurosat_npz/
+data/oscd_npz/
+
+# Results and outputs
+results/
+*.zip
+
+# Model checkpoints and weights
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Large datasets and processed data
+*.npz
+*.npy
+*.tif
+*.tiff
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+
+# Configuration files with sensitive data
+.env
+config.ini
+secrets.json
+
+# Backup files
+*.bak
+*.backup
+
+# Large model files
+*.bin
+*.safetensors
+
+# TensorBoard logs
+runs/
+tensorboard_logs/
+
+# MLflow
+mlruns/
+
+# Weights & Biases
+wandb/
+
+# Large CSV files (if they contain data)
+*.csv
+
+# Large JSON files (if they contain data)
+*.json
+
